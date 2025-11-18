@@ -1,3 +1,39 @@
 # OS files
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Image processing
+*.psd
+*.ai
+*.sketch
+
+# Node modules (if adding any tooling)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if adding any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# Build outputs
+dist/
+build/

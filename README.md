@@ -21,11 +21,29 @@
 
 喜欢就点 ⭐ Star 收藏起来吧！
 
+## 📊 分类快速导航
+
+| 分类 | 案例 |
+|------|------|
+| 🎨 **风格转换与变形** | [1](#例-1-插画变手办by-zho_zho_zho), [11](#例-11-动漫转真人coserby-zho_zho_zho), [17](#例-17-定制大理石雕塑by-umesh_ai), [45](#例-45-乐高玩具小人by-zho_zho_zho), [46](#例-46-高达模型小人by-zho_zho_zho), [54](#例-54-动漫雕像放入现实by-riddi0908), [57](#例-57-漫画风格转换by-nobisiro_2023) |
+| 👕 **时尚与服装** | [15](#例-15-更换多种发型by-balconychy), [21](#例-21-ootd穿搭by-302ai), [22](#例-22-人物换衣by-skirano), [36](#例-36-虚拟试妆by-zho_zho_zho), [37](#例-37-妆面分析by-zho_zho_zho), [52](#例-52-时尚服装拼贴画by-tetumemo) |
+| 🏗️ **3D与等距** | [4](#例-4-分离出3d建筑制作等距模型by-zieeett), [23](#例-23-多视图结果生成by-error_http_404), [33](#例-33-地图生成等距建筑by-demishassabis), [58](#例-58-等距全息投影图by-tetumemo), [59](#例-59-minecraft-风格场景生成by-tetumemo), [61](#例-61-平面图3d渲染by-op7418) |
+| 🎭 **角色与姿态控制** | [8](#例-8-手绘图控制多角色姿态by-op7418), [12](#例-12-生成角色设定by-zho_zho_zho), [25](#例-25-人物姿势修改by-arrakis_ai), [26](#例-26-线稿图生成图像by-zho_zho_zho), [34](#例-34-参考图控制人物表情by-zho_zho_zho), [40](#例-40-超多人物姿势生成by-tapehead_lab), [43](#例-43-控制人物脸型by-zho_zho_zho) |
+| 🖼️ **图像增强与编辑** | [7](#例-7-自动修图by-op7418), [13](#例-13-色卡线稿上色by-zho_zho_zho), [20](#例-20-旧照片上色by-geminiapp), [27](#例-27-为图像添加水印by-aimachete), [29](#例-29-红笔批注by-aimachete), [42](#例-42-叠加滤镜材质by-zho_zho_zho), [44](#例-44-光影控制by-zho_zho_zho), [50](#例-50-图像外扩修复by-bwabbage), [62](#例-62-重置相机参数by-hckinz) |
+| 🗺️ **地图与位置** | [2](#例-2-根据地图箭头生成地面视角图片by-tokumin), [3](#例-3-真实世界的ar信息化by-bilawalsidhu), [9](#例-9-跨视角图像生成by-op7418), [38](#例-38-google地图视角下的中土世界by-techhallo), [51](#例-51-古老地图生成古代场景by-levelsio) |
+| 🍔 **食物与烹饪** | [18](#例-18-根据食材做菜by-gdgtify), [30](#例-30-爆炸的食物by-icreatelife), [48](#例-48-食物卡路里标注by-icreatelife) |
+| 📦 **产品与包装** | [10](#例-10-定制人物贴纸by-op7418), [41](#例-41-物品包装生成by-zho_zho_zho), [53](#例-53-精致可爱的产品照片by-azed_ai), [55](#例-55-痛车制作by-riddi0908), [67](#例-67-珠宝首饰设计by-gdgtify), [68](#例-68-周边设计by-0xframer) |
+| 📚 **教育与信息** | [14](#例-14-文章信息图by-黄建同学), [16](#例-16-模型标注讲解图by-berryxia_ai), [19](#例-19-数学题推理by-gorden-sun), [28](#例-28-知识推理生成图像by-icreatelife), [47](#例-47-硬件拆解图by-aiimagined) |
+| 🎬 **创意与艺术** | [24](#例-24-电影分镜by-geminiapp), [31](#例-31-制作漫画书by-icreatelife), [32](#例-32-动作人偶by-icreatelife), [35](#例-35-插画绘画过程四格by-zho_zho_zho), [39](#例-39-印刷插画生成by-umesh), [56](#例-56-漫画构图by-namaedousiyoka), [64](#例-64-场景-a6-折叠卡by-gdgtify) |
+| 🧩 **多图融合** | [6](#例-6-多参考图像生成by-mrdavids1), [60](#例-60-材质球赋予材质by-zho_zho_zho), [65](#例-65-设计国际象棋by-gdgtify), [66](#例-66-分割对照样式照片by-fofrai) |
+| 🕰️ **时间与历史** | [5](#例-5-不同时代自己的照片by-amirmushich), [63](#例-63-制作证件照by-songguoxiansen) |
+| 🔧 **技术与工具** | [49](#例-49-提取信息并放置透明图层by-nglprz) |
+
 ## 📰 News
 
-- **Sep-9-2025:** 3️⃣ Third repository update
-- **Sep-3-2025:** 2️⃣ Second repository update
-- **Aug-28-2025:** 🎉 1️⃣ ${\color{red} First\ Awesome-Nano-Banana-images \ update!}$
+- **Sep-9-2024:** 3️⃣ Third repository update
+- **Sep-3-2024:** 2️⃣ Second repository update
+- **Aug-28-2024:** 🎉 1️⃣ ${\color{red} First\ Awesome-Nano-Banana-images \ update!}$
 
 ## 📑 Menu
 

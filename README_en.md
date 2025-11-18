@@ -20,12 +20,29 @@ These cases mainly come from Twitter/X 🐦, Xiaohongshu 📕 and other self-med
 
 If you like it, please ⭐ Star to bookmark it!
 
+## 📊 Quick Navigation by Category
+
+| Category | Cases |
+|----------|-------|
+| 🎨 **Style Transfer & Transformation** | [1](#case-1-illustration-to-figureby-zho_zho_zho), [11](#case-11-anime-to-real-coserby-zho_zho_zho), [17](#case-17-custom-marble-sculptureby-umesh_ai), [45](#case-45-lego-minifigureby-zho_zho_zho), [46](#case-46-gundam-model-figureby-zho_zho_zho), [54](#case-54-place-anime-statue-in-real-lifeby-riddi0908), [57](#case-57-manga-style-conversionby-nobisiro_2023) |
+| 👕 **Fashion & Clothing** | [15](#case-15-change-multiple-hairstylesby-balconychy), [21](#case-21-ootd-outfitby-302ai), [22](#case-22-character-clothing-changeby-skirano), [36](#case-36-virtual-makeup-try-onby-zho_zho_zho), [37](#case-37-makeup-analysisby-zho_zho_zho), [52](#case-52-fashion-moodboard-collageby-tetumemo) |
+| 🏗️ **3D & Isometric** | [4](#case-4-extract-3d-buildingsmake-isometric-modelsby-zieeett), [23](#case-23-multi-view-result-generationby-error_http_404), [33](#case-33-map-to-isometric-buildingsby-demishassabis), [58](#case-58-isometric-holographic-wireframeby-tetumemo), [59](#case-59-minecraft-style-scene-generationby-tetumemo), [61](#case-61-floor-plan-3d-renderby-op7418) |
+| 🎭 **Character & Pose Control** | [8](#case-8-hand-drawing-controls-multi-character-posesby-op7418), [12](#case-12-generate-character-designby-zho_zho_zho), [25](#case-25-character-pose-modificationby-arrakis_ai), [26](#case-26-generate-image-from-line-drawingby-zho_zho_zho), [34](#case-34-reference-image-controls-character-expressionby-zho_zho_zho), [40](#case-40-multiple-character-poses-generationby-tapehead_lab), [43](#case-43-control-character-face-shapeby-zho_zho_zho) |
+| 🖼️ **Image Enhancement & Editing** | [7](#case-7-automatic-photo-editingby-op7418), [13](#case-13-color-line-art-with-color-paletteby-zho_zho_zho), [20](#case-20-old-photo-colorizationby-geminiapp), [27](#case-27-add-watermark-to-imageby-aimachete), [29](#case-29-red-pen-annotationsby-aimachete), [42](#case-42-overlay-filtermaterialby-zho_zho_zho), [44](#case-44-lighting-controlby-zho_zho_zho), [50](#case-50-image-outpainting-repairby-bwabbage), [62](#case-62-reset-camera-parametersby-hckinz) |
+| 🗺️ **Map & Location** | [2](#case-2-generate-ground-view-from-map-arrowby-tokumin), [3](#case-3-real-world-ar-informationby-bilawalsidhu), [9](#case-9-cross-view-image-generationby-op7418), [38](#case-38-google-maps-view-of-middle-earthby-techhallo), [51](#case-51-ancient-map--historical-scene-photoby-levelsio) |
+| 🍔 **Food & Culinary** | [18](#case-18-cook-based-on-ingredientsby-gdgtify), [30](#case-30-explosive-foodby-icreatelife), [48](#case-48-food-calorie-annotationby-icreatelife) |
+| 📦 **Product & Packaging** | [10](#case-10-custom-character-stickersby-op7418), [41](#case-41-product-packaging-generationby-zho_zho_zho), [53](#case-53-delicate-cute-product-photoby-azed_ai), [55](#case-55-create-an-itasha-carby-riddi0908), [67](#case-67-jewelry-designby-gdgtify), [68](#case-68-merchandise-designby-0xframer) |
+| 📚 **Educational & Informational** | [14](#case-14-article-infographicby-黄建同学), [16](#case-16-model-annotation-explanation-diagramby-berryxia_ai), [19](#case-19-math-problem-reasoningby-gorden-sun), [28](#case-28-knowledge-reasoning-image-generationby-icreatelife), [47](#case-47-hardware-exploded-viewby-aiimagined) |
+| 🎬 **Creative & Artistic** | [24](#case-24-movie-storyboardby-geminiapp), [31](#case-31-create-comic-bookby-icreatelife), [32](#case-32-action-figureby-icreatelife), [35](#case-35-illustration-drawing-process-four-panelby-zho_zho_zho), [39](#case-39-typographic-illustration-generationby-umesh), [56](#case-56-manga-compositionby-namaedousiyoka), [64](#case-64-scene-a6-folding-cardby-gdgtify) |
+| 🧩 **Multi-Image Composition** | [6](#case-6-multi-reference-image-generationby-mrdavids1), [60](#case-60-apply-material-sphere-to-logoby-zho_zho_zho), [65](#case-65-chess-piece-designby-gdgtify), [66](#case-66-split-comparison-style-photoby-fofrai) |
+| 🕰️ **Time & Historical** | [5](#case-5-photos-of-yourself-in-different-erasby-amirmushich), [63](#case-63-create-id-photoby-songguoxiansen) |
+| 🔧 **Technical & Tools** | [49](#case-49-extract-subject-and-place-on-transparent-layerby-nglprz) |
 
 ## 📰 News
 
-- **Sep-9-2025:** 3️⃣ Third repository update
-- **Sep-3-2025:** 2️⃣ Second repository update
-- **Aug-28-2025:** 🎉 1️⃣ ${\color{red} First\ Awesome-Nano-Banana-images \ update!}$
+- **Sep-9-2024:** 3️⃣ Third repository update
+- **Sep-3-2024:** 2️⃣ Second repository update
+- **Aug-28-2024:** 🎉 1️⃣ ${\color{red} First\ Awesome-Nano-Banana-images \ update!}$
 
 
 

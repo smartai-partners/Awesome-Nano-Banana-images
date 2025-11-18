@@ -24,9 +24,9 @@
 
 ## 📰 뉴스
 
-- **Sep-9-2025:** 3️⃣ 세번째 repo 업데이트
-- **Sep-3-2025:** 2️⃣ 두번째 repo 업데이트
-- **Aug-28-2025:** 🎉 1️⃣ ${\color{red}\ Awesome-Nano-Banana-images \ 첫 업데이트!}$
+- **Sep-9-2024:** 3️⃣ 세번째 repo 업데이트
+- **Sep-3-2024:** 2️⃣ 두번째 repo 업데이트
+- **Aug-28-2024:** 🎉 1️⃣ ${\color{red}\ Awesome-Nano-Banana-images \ 첫 업데이트!}$
 
 
 
